@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard Dashboard</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CyberGuard</h1>
+        <p>Network Security Monitoring System</p>
+    </header>
+
+    <main>
+        <section class="stats">
+
+            <div class="card">
+                <h2>Total Records</h2>
+                <p id="total-records">--</p>
+            </div>
+
+            <div class="card">
+                <h2>Open Ports</h2>
+                <p id="open-ports">--</p>
+            </div>
+
+            <div class="card">
+                <h2>Closed Ports</h2>
+                <p id="closed-ports">--</p>
+            </div>
+
+            <div class="card">
+                <h2>Security Alerts</h2>
+                <p id="security-alerts">--</p>
+            </div>
+
+        </section>
+
+        <section class="network">
+            <h2>Network Information</h2>
+            <p id="hostname">Hostname: --</p>
+            <p id="ip-address">IP Address: --</p>
+        </section>
+
+        <section class="actions">
+            <button id="scan-button">Run Port Scan</button>
+            <button id="alert-button">Security Check</button>
+        </section>
+<section class="monitoring">
+    <h2>Automatic Monitoring</h2>
+
+    <p id="monitor-status">Monitoring: Inactive</p>
+
+    <label for="scan-interval">Scan Interval:</label>
+
+    <select id="scan-interval">
+        <option value="30000">30 Seconds</option>
+        <option value="60000">1 Minute</option>
+        <option value="300000">5 Minutes</option>
+        <option value="600000">10 Minutes</option>
+    </select>
+
+    <button id="start-monitor">Start Monitoring</button>
+    <button id="stop-monitor">Stop Monitoring</button>
+</section>
+
+<section class="charts">
+    <h2>Port Scan Analysis</h2>
+
+    <div class="chart-container">
+        <canvas id="portChart"></canvas>
+    </div>
+</section>
+
+<section class="port-status">
+    <h2>Port Status</h2>
+
+    <table>
+        <thead>
+<tr>
+    <th>Port</th>
+    <th>Service</th>
+    <th>Status</th>
+    <th>Last Checked</th>
+    <th>Risk Level</th>
+    <th>Recommendation</th>
+</tr>
+        </thead>
+
+        <tbody id="port-table"></tbody>
+    </table>
+</section>
+
+        <section class="history">
+            <h2>Scan History</h2>
+            <div id="scan-history"></div>
+        </section>
+
+    </main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+<script src="/frontend/script.js"></script>
+
+</body>
+</html>
+
